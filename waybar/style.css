@@ -167,6 +167,22 @@ window#waybar {
     padding: 0 7px;
 }
 
+#power-profiles-daemon {
+    padding: 0 8px;
+}
+
+#power-profiles-daemon.performance {
+    color: #ff5555;
+}
+
+#power-profiles-daemon.balanced {
+    color: #f5f5f5;
+}
+
+#power-profiles-daemon.power-saver {
+    color: #50fa7b;
+}
+
 tooltip {
     background: #000000;
     border: 1px solid #4c7899;
